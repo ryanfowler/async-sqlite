@@ -40,7 +40,7 @@ All Cargo features are pass-through to `rusqlite`. The `rusqlite` dependency has
 
 ## Releases
 
-Version 0.7.0 uses rusqlite 0.41. The library exposes rusqlite types in its public API. Treat incompatible rusqlite upgrades as breaking changes; before version 1.0, increment the minor version.
+Version 0.8.0 uses rusqlite 0.43. The library exposes rusqlite types in its public API. Treat incompatible rusqlite upgrades as breaking changes; before version 1.0, increment the minor version.
 
 ## Testing
 
